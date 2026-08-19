@@ -123,7 +123,6 @@ Examples include:
 
 - Vegas Pro
 - AVS Video Editor
-- Adobe After Effects
 - Other video editors
 - Audio/VST software
 
