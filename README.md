@@ -12,9 +12,13 @@ Each effect recipe may contain:
 
 - Effect name
 - Alternative names and aliases
-- Creator or contributor
-- Source
+- Original author or creator
+- Contributor
+- First known creation or invention date
+- Original source
 - Original software
+- Operating system or platform
+- Methods for recreating the effect
 - Video effects
 - Audio effects
 - Presets
@@ -23,6 +27,7 @@ Each effect recipe may contain:
 - VST plugins
 - Effect order
 - Version or variant
+- Cross-platform recreations
 - Notes about reconstruction or uncertainty
 
 Examples include:
@@ -64,38 +69,75 @@ Each entry should identify where its information came from whenever possible.
 
 An effect is treated as a **recipe**, rather than simply a name.
 
+Each recipe can contain one or more **methods** for creating or recreating the effect.
+
 For example:
 
 ```text
 G-Major
-├── Software: Vegas Pro
-├── Video
-│   └── Invert Color
-└── Audio
-    └── Pitch
-        ├── +12
-        ├── +7
-        ├── +4
-        ├── 0
-        ├── -5
-        └── -12
+├── Method 1 — Vegas Pro
+│   ├── Video
+│   │   └── Invert Color
+│   └── Audio
+│       └── Pitch
+│           ├── +12
+│           ├── +7
+│           ├── +4
+│           ├── 0
+│           ├── -5
+│           └── -12
+│
+├── Method 2 — AVS Video Editor
+│   └── [equivalent recipe]
+│
+└── Method 3 — Other editor
+    └── [equivalent recipe]
 ```
 
 A more complicated recipe may contain multiple effects:
 
 ```text
 CoNfUsIoN
-├── Software: Vegas Pro
-├── Video
-│   ├── Mirror
-│   │   └── Preset: Reflect Left
-│   └── LAB Adjust
-│       └── Preset: Invert Luminosity
-└── Audio
-    └── Reverse
+├── Method 1 — Vegas Pro
+│   ├── Video
+│   │   ├── Mirror
+│   │   │   └── Preset: Reflect Left
+│   │   └── LAB Adjust
+│   │       └── Preset: Invert Luminosity
+│   └── Audio
+│       └── Reverse
 ```
 
-This structure makes it possible to search for individual components and compare different recipes.
+This structure makes it possible to search for individual components and compare different methods.
+
+## Methods
+
+An effect may have multiple methods for creating or recreating it.
+
+A method represents a specific editing application, workflow, or platform used to produce the effect.
+
+For example:
+
+- **Method 1 — Vegas Pro**
+- **Method 2 — AVS Video Editor**
+- **Method 3 — Kdenlive**
+- **Method 4 — Other editor**
+
+The original method should be identified when known.
+
+Alternative methods should be documented separately so that differences between the original recipe and other implementations are preserved.
+
+Methods may be created for different platforms, including:
+
+- Windows
+- macOS
+- Linux
+- iOS
+- Android
+- Web-based editors
+- Other supported platforms
+
+A method does not have to use the same software as the original recipe. It may instead provide an equivalent workflow for recreating the same effect.
 
 ## Effect variants
 
@@ -115,6 +157,57 @@ G-Major
 
 Variants should therefore be stored separately when their instructions or settings differ significantly.
 
+A variant may have its own:
+
+- Creator
+- Date
+- Software
+- Method
+- Recipe
+- Source
+- Settings
+- Historical information
+
+## Origin and history
+
+Whenever the information is known, an effect should record its historical origin.
+
+Useful information includes:
+
+- Original author or creator
+- First known creation date
+- First known documentation date
+- Original software
+- Original method
+- Original source
+- Later contributors
+- Later variants
+- Recreated versions
+
+The **original creator**, **database contributor**, and **source** should not automatically be treated as the same person.
+
+For example:
+
+```text
+Effect: G-Major
+
+Original creator: [creator]
+First known date: [date/year]
+Original software: Vegas Pro
+
+Source:
+- [original source]
+
+Database contributor:
+- [GitHub contributor]
+
+Methods:
+- Method 1 — Vegas Pro
+- Method 2 — [other editor]
+```
+
+If the original creator or date is unknown, record it as unknown rather than guessing.
+
 ## Software
 
 Recipes may depend on the editing software used to create them.
@@ -125,8 +218,12 @@ Examples include:
 - AVS Video Editor
 - Other video editors
 - Audio/VST software
+- Mobile editors
+- Web-based editors
 
 Software-specific settings should be preserved instead of attempting to convert them into generic instructions.
+
+When another program is used to recreate an effect, document it as a separate method.
 
 ## Accuracy
 
@@ -183,24 +280,32 @@ Contributions are welcome.
 When adding an effect, please provide as much of the following information as possible:
 
 1. Effect name
-2. Creator
-3. Software
-4. Complete effect chain
-5. Presets
-6. Parameter values
-7. Audio settings
-8. Original source
-9. Source URL
-10. Version or variant
-11. Verification status
+2. Original author or creator
+3. Contributor
+4. First known creation date
+5. Software
+6. Platform
+7. Method
+8. Complete effect chain
+9. Presets
+10. Parameter values
+11. Audio settings
+12. Original source
+13. Source URL
+14. Version or variant
+15. Verification status
 
 If the recipe was reconstructed, explain how it was reconstructed.
+
+If an alternative method is provided, identify the software and platform used for that method.
 
 ### Example contribution
 
 ```text
 Effect: G-Major 74
-Software: Vegas Pro
+
+Original software: Vegas Pro
+Method: Method 1 — Vegas Pro
 
 Video:
 - LAB Adjust
