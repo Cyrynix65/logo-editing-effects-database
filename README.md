@@ -322,42 +322,33 @@ Status: documented
 Source: Logo Editing Wiki
 ```
 
-Discord Community
+## Discord Community
 
 The Logo Editing Effects Database is a community project. Contributors can join the project's Discord server to work together on researching, documenting, and verifying effect recipes.
 
-What can you do?
+### What can you do?
 
 You can help by:
 
-Submit an effect — Add an effect that is missing from the database.
+- **Submit an effect** — Add an effect that is missing from the database.
+- **Document a recipe** — Provide the steps and settings needed to recreate an effect.
+- **Find a source** — Help locate the original Wiki page, YouTube video, creator, or other source.
+- **Identify the creator** — Help determine who originally created an effect.
+- **Research the history** — Find the earliest known date, version, or documentation of an effect.
+- **Add a method** — Document how to create the same effect using another editing program.
+- **Add a variant** — Document a different version of an existing effect.
+- **Correct an effect** — Report incorrect settings or missing information.
+- **Verify a recipe** — Test an effect and confirm whether the documented settings work.
+- **Recreate an effect** — Reproduce an effect using different software or a different platform.
+- **Improve documentation** — Help organize and clarify existing recipes.
 
-Document a recipe — Provide the steps and settings needed to recreate an effect.
-
-Find a source — Help locate the original Wiki page, YouTube video, creator, or other source.
-
-Identify the creator — Help determine who originally created an effect.
-
-Research the history — Find the earliest known date, version, or documentation of an effect.
-
-Add a method — Document how to create the same effect using another editing program.
-
-Add a variant — Document a different version of an existing effect.
-
-Correct an effect — Report incorrect settings or missing information.
-
-Verify a recipe — Test an effect and confirm whether the documented settings work.
-
-Recreate an effect — Reproduce an effect using different software or a different platform.
-
-Improve documentation — Help organize and clarify existing recipes.
-
-Methods
+### Methods
 
 You can document multiple methods for the same effect.
 
 For example:
 
+```text id="3c2jzr"
 G-Major
 
 Method 1 — Vegas Pro
@@ -368,33 +359,29 @@ Method 2 — AVS Video Editor
 
 Method 3 — Another editor
 └── Alternative recreation
+```
 
 The original method should be preserved when it is known. Other methods can be added without replacing the original recipe.
 
 Methods can use different platforms, including:
 
-Windows
+- Windows
+- macOS
+- Linux
+- iOS
+- Android
+- Web-based editors
+- Other editing platforms
 
-macOS
-
-Linux
-
-iOS
-
-Android
-
-Web-based editors
-
-Other editing platforms
-
-You don't have to know everything
+### You don't have to know everything
 
 You do not need to have a complete recipe before contributing.
 
-You can contribute one piece of information and let other contributors help complete it.
+You can contribute **one piece of information** and let other contributors help complete it.
 
 For example:
 
+```text id="oj9vte"
 "I found a video showing this effect."
 
 "I think this effect was originally made in Vegas Pro."
@@ -406,13 +393,15 @@ For example:
 "I tested this recipe and it works."
 
 "I recreated this effect in another editor."
+```
 
 Small pieces of information can be combined into a complete database entry.
 
-Recommended contribution information
+### Recommended contribution information
 
 When possible, provide:
 
+```text id="j2v2ll"
 Effect:
 Original creator:
 First known date:
@@ -428,15 +417,17 @@ Source:
 Source URL:
 Verification status:
 Notes:
+```
 
-Don't worry if some fields are unknown. Unknown information should be left unknown rather than guessed.
+Don't worry if some fields are unknown. **Unknown information should be left unknown rather than guessed.**
 
-Research and verification
+### Research and verification
 
 Contributors can work together to determine whether information is accurate.
 
 A typical workflow is:
 
+```text id="d8f9q1"
 Find an effect
       ↓
 Find its source
@@ -454,18 +445,19 @@ Add variants or alternative methods
 Verify the information
       ↓
 Add it to the database
+```
 
 Not every contribution has to go through every step. An incomplete discovery can still be useful if it gives other contributors something to research.
 
-Join the community
+### Join the community
 
 If you want to help make this database possible, join the project's Discord community.
 
 The Discord server is where contributors can collaborate on research, discuss recipes, find sources, test methods, and help one another document Logo Editing effects.
 
-Discord: [Discord server invite]
+**Discord:** [Discord server invite]
 
-You don't have to build the database alone. Find something, share what you know, and let the community help complete it.
+> **You don't have to build the database alone. Find something, share what you know, and let the community help complete it.**
 
 
 ## Copyright and attribution
