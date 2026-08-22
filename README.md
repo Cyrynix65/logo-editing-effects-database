@@ -334,12 +334,22 @@ Source material should not be unnecessarily redistributed when linking to the or
 
 ## Disclaimer
 
-Effect names and recipes may vary between creators, software versions, and community traditions.
+Effect names and recipes may vary between creators, software versions, platforms, and community traditions.
 
 A recipe in this database represents the information available from its cited source and should not automatically be considered the definitive version of an effect.
 
+Alternative methods are documented as recreations or implementations unless they are known to be the original method.
+
 ## Goal
 
-The long-term goal is to create a searchable, structured archive of Logo Editing techniques that preserves not only **what an effect is called**, but also **how it was actually made**.
+The long-term goal is to create a searchable, structured archive of Logo Editing techniques that preserves not only **what an effect is called**, but also:
 
-> **Document the effect. Preserve the recipe. Credit the creator.**
+- **Who created it**
+- **When it was first created**
+- **What software originally made it**
+- **How it was originally made**
+- **What variants exist**
+- **How it can be recreated in other software**
+- **Where the information came from**
+
+> **Document the effect. Preserve the recipe. Preserve its history. Credit the creator.**
